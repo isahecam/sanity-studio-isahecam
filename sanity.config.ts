@@ -10,7 +10,7 @@ export default defineConfig({
   name: "default",
   title: "isahecam.com",
 
-  projectId: "owptitl8",
+  projectId: "8er7qk8g",
   dataset: "production",
 
   mediaLibrary: {
