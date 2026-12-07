@@ -20,28 +20,28 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@portabletext/react": "^8.0.0",
-    "@sanity/vision": "^6.11.0",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "sanity": "^6.11.0",
-    "sanity-plugin-internationalized-array": "^5.1.27",
-    "sanity-plugin-singleton-management": "^1.0.7",
-    "styled-components": "^6.1.18"
+    "@portabletext/react": "^8.0.2",
+    "@sanity/vision": "^6.27.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^6.27.0",
+    "sanity-plugin-internationalized-array": "^6.0.1",
+    "sanity-plugin-singleton-management": "^1.1.2",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.2",
-    "@commitlint/config-conventional": "^21.2.2",
-    "@commitlint/types": "^21.2.0",
-    "@sanity/eslint-config-studio": "^6.0.0",
-    "@types/react": "^19.2.14",
-    "eslint": "^9.28",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
+    "@sanity/eslint-config-studio": "^7.0.0",
+    "@types/react": "^19.3.3",
+    "eslint": "^10.16.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.3.0",
-    "oxfmt": "^0.63.0",
-    "oxlint": "^1.78.0",
-    "prettier": "^3.5",
-    "typescript": "^5.8"
+    "lint-staged": "^17.6.3",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0.3"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,mjs,cjs}": "pnpm run lint",
